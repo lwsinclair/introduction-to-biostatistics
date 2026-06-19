@@ -1,0 +1,445 @@
+                                                The UNIVARIATE Procedure
+                                                     Variable:  TC
+
+                                                        Moments
+
+N                                 78    Sum Weights                       78
+Mean                      194.915964    Sum Observations        15203.445223
+Std Deviation              46.686321    Variance                 2179.612554
+Skewness                    0.649707    Kurtosis                   -0.108051
+Uncorrected SS        3131224.354640    Corrected SS           167830.166679
+Coeff Variation            23.952025    Std Error Mean              5.286185
+
+           Basic Statistical Measures           
+
+Location              Variability               
+--------  ----------  -------------  -----------
+Mean      194.915964  Std Deviation    46.686321
+Median    187.289117  Variance       2179.612554
+Mode               .  Range           198.890121
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min      105.301643
+1%          105.301643
+5%          118.443095
+10%         145.295942
+25% Q1      161.584512
+50% Median  187.289117
+75% Q3      211.292932
+90%         276.685700
+95%         289.209285
+99%         304.191765
+100% Max    304.191765
+
+           Extreme Observations           
+
+Lowest                Highest             
+--------  ----------  --------  ----------
+Value     105.301643  Value     287.920952
+Value     117.639457  Value     289.209285
+Value     117.943550  Value     293.952767
+Value     118.443095  Value     297.641487
+Value     136.816636  Value     304.191765
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.945695519  0.002303015
+Kolmogorov-Smirnov  0.119284227  0.2003036
+Anderson-Darling    1.545660715    0.0001
+Cramer-von Mises    0.256807939  0.17990677
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         36.872710365         0
+Sign                       39         0
+Signed Rank              3081         0
+
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  LC
+
+                                                        Moments
+
+N                                 78    Sum Weights                       78
+Mean                       90.768363    Sum Observations         7079.932324
+Std Deviation              50.099018    Variance                 2509.911576
+Skewness                    0.456778    Kurtosis                   -0.404284
+Uncorrected SS         835897.059520    Corrected SS           193263.191361
+Coeff Variation            55.194361    Std Error Mean              5.672597
+
+          Basic Statistical Measures           
+
+Location             Variability               
+--------  ---------  -------------  -----------
+Mean      90.768363  Std Deviation    50.099018
+Median    81.563066  Variance       2509.911576
+Mode              .  Range           219.988290
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min       -8.192316
+1%           -8.192316
+5%           21.705343
+10%          28.227137
+25% Q1       53.228411
+50% Median   81.563066
+75% Q3      125.667624
+90%         161.084457
+95%         187.740512
+99%         211.795974
+100% Max    211.795974
+
+          Extreme Observations           
+
+Lowest               Highest             
+--------  ---------  --------  ----------
+Value     -8.192316  Value     186.132641
+Value     13.417148  Value     187.740512
+Value     16.067684  Value     194.611813
+Value     21.705343  Value     205.753845
+Value     23.063748  Value     211.795974
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.972125438  0.084686618
+Kolmogorov-Smirnov  0.089489766  0.530458811
+Anderson-Darling    0.641091326      0.05
+Cramer-von Mises    0.102116917  0.575740948
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         16.0012015         0
+Sign                       38         0
+Signed Rank              3079         0
+
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  HC
+
+                                                        Moments
+
+N                                 78    Sum Weights                       78
+Mean                       59.237149    Sum Observations         4620.497641
+Std Deviation              13.948138    Variance                  194.550550
+Skewness                    0.011525    Kurtosis                    0.530977
+Uncorrected SS         288685.500675    Corrected SS            14980.392369
+Coeff Variation            23.546268    Std Error Mean              1.579316
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      59.237149  Std Deviation   13.948138
+Median    58.544826  Variance       194.550550
+Mode              .  Range           75.140267
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      19.184603
+1%          19.184603
+5%          37.834094
+10%         46.246911
+25% Q1      50.393251
+50% Median  58.544826
+75% Q3      69.427060
+90%         77.850756
+95%         83.071840
+99%         94.324870
+100% Max    94.324870
+
+          Extreme Observations          
+
+Lowest               Highest            
+--------  ---------  --------  ---------
+Value     19.184603  Value     78.972671
+Value     22.266469  Value     83.071840
+Value     36.175078  Value     84.042877
+Value     37.834094  Value     91.684989
+Value     43.278357  Value     94.324870
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.973865773  0.10875725
+Kolmogorov-Smirnov  0.089828552  0.525632156
+Anderson-Darling    0.740124385      0.05
+Cramer-von Mises    0.115186184  0.516434023
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         37.508113347         0
+Sign                       39         0
+Signed Rank              3081         0
+
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  TR
+
+                                                        Moments
+
+N                                 78    Sum Weights                       78
+Mean                      127.955054    Sum Observations         9980.494224
+Std Deviation              69.524979    Variance                 4833.722683
+Skewness                    1.412577    Kurtosis                    3.419147
+Uncorrected SS        1649251.325426    Corrected SS           372196.646561
+Coeff Variation            54.335469    Std Error Mean              7.872154
+
+           Basic Statistical Measures           
+
+Location              Variability               
+--------  ----------  -------------  -----------
+Mean      127.955054  Std Deviation    69.524979
+Median    123.433725  Variance       4833.722683
+Mode               .  Range           362.336190
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min       27.025124
+1%           27.025124
+5%           44.498584
+10%          49.097880
+25% Q1       78.275554
+50% Median  123.433725
+75% Q3      165.248389
+90%         220.230993
+95%         245.963495
+99%         389.361315
+100% Max    389.361315
+
+          Extreme Observations           
+
+Lowest               Highest             
+--------  ---------  --------  ----------
+Value     27.025124  Value     223.875926
+Value     27.222865  Value     245.963495
+Value     43.402745  Value     245.985993
+Value     44.498584  Value     389.163285
+Value     44.520999  Value     389.361315
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.897308715  0.000011822
+Kolmogorov-Smirnov  0.09579119  0.443932256
+Anderson-Darling    1.373536957    0.0001
+Cramer-von Mises    0.181703499  0.306314054
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         16.25413569         0
+Sign                       39         0
+Signed Rank              3081         0
+
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  GL
+
+                                                        Moments
+
+N                                 78    Sum Weights                       78
+Mean                       96.061900    Sum Observations         7492.828192
+Std Deviation              33.875636    Variance                 1147.558728
+Skewness                   -0.328697    Kurtosis                   -0.540465
+Uncorrected SS         808137.333830    Corrected SS            88362.022045
+Coeff Variation            35.264383    Std Error Mean              3.835660
+
+           Basic Statistical Measures           
+
+Location              Variability               
+--------  ----------  -------------  -----------
+Mean       96.061900  Std Deviation    33.875636
+Median    100.806695  Variance       1147.558728
+Mode               .  Range           145.582666
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min       18.764394
+1%           18.764394
+5%           31.769521
+10%          47.423176
+25% Q1       73.183745
+50% Median  100.806695
+75% Q3      123.792205
+90%         134.758112
+95%         145.793957
+99%         164.347060
+100% Max    164.347060
+
+          Extreme Observations           
+
+Lowest               Highest             
+--------  ---------  --------  ----------
+Value     18.764394  Value     144.902125
+Value     24.327436  Value     145.793957
+Value     26.145129  Value     146.020042
+Value     31.769521  Value     161.974630
+Value     35.924063  Value     164.347060
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.976818106  0.16580364
+Kolmogorov-Smirnov  0.075886746  0.73110822
+Anderson-Darling    0.581809958       0.1
+Cramer-von Mises    0.092152047  0.625985793
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         25.044421995         0
+Sign                       39         0
+Signed Rank              3081         0
+
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  CP
+
+                                                        Moments
+
+N                                 78    Sum Weights                       78
+Mean                        3.401266    Sum Observations          265.298778
+Std Deviation               5.894898    Variance                   34.749828
+Skewness                    4.233906    Kurtosis                   20.489860
+Uncorrected SS           3578.088548    Corrected SS             2675.736731
+Coeff Variation           173.314812    Std Error Mean              0.667466
+
+         Basic Statistical Measures         
+
+Location            Variability             
+--------  --------  -------------  ---------
+Mean      3.401266  Std Deviation   5.894898
+Median    1.428377  Variance       34.749828
+Mode             .  Range          35.256756
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min       0.008678
+1%           0.008678
+5%           0.231601
+10%          0.343503
+25% Q1       0.834258
+50% Median   1.428377
+75% Q3       3.850947
+90%          8.546508
+95%         12.334398
+99%         35.265435
+100% Max    35.265435
+
+         Extreme Observations          
+
+Lowest              Highest            
+--------  --------  --------  ---------
+Value     0.008678  Value      8.860880
+Value     0.107884  Value     12.334398
+Value     0.198348  Value     12.363497
+Value     0.231601  Value     34.864824
+Value     0.247497  Value     35.265435
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.498416362         0
+Kolmogorov-Smirnov  0.282472348  0.000005339
+Anderson-Darling    11.54004132    0.0001
+Cramer-von Mises    2.178883417  0.000003937
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         5.09579116  0.000002412
+Sign                       39         0
+Signed Rank              3081         0
+
+                                                  The MEANS Procedure
+
+ Variable   Coeff of Variation
+ -----------------------------
+ HC                 23.4687496
+ TR                 55.3391370
+ -----------------------------
+

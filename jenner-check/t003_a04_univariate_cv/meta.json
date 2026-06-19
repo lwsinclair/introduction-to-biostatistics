@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_a04_univariate_cv",
+  "source_file": "assignment-04/assignment-04-code.sas",
+  "source_blob_sha": "ad377900280100be156d22cfb3ed824c66ff0ff2",
+  "source_commit": "53684d34c8dc6bf8496308ca9236800c789fa444",
+  "tier": "real_data",
+  "notes": "Problems 4-a and 4-d: PROC UNIVARIATE normality tests (Shapiro-Wilk, K-S, Anderson-Darling, Cramer-von Mises) over six lab measures, and PROC MEANS coefficient-of-variation. Original PROC IMPORT of Data.csv replaced with an inline DATA step carrying the same patient records; analysis code unchanged."
+}

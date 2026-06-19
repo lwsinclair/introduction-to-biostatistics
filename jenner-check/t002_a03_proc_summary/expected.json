@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-19T05:51:29Z",
+  "_captured_run_id": "r_019ede6e8da87682940a99fd04946c00",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC MEANS",
+    "NOTE: PROC MEANS statement used.",
+    "NOTE: PROC PRINT data=work.carsummry",
+    "NOTE: PROC PRINT completed: 12 observations printed, 8 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,31 @@
+                                                  The MEANS Procedure
+
+                              Analysis Variable : MSRP Manufacturer suggested retail price
+
+                                  N
+        Vehicle type            Obs           Mean        Std Dev
+        ---------------------------------------------------------
+        SUV                       2          44570          10783
+        Sedan                    10          20996           7426
+        ---------------------------------------------------------
+
+                                                  The MEANS Procedure
+
+                                   Analysis Variable : CHOLESTEROL Serum cholesterol
+
+        Sex                Mean          N Obs         N Miss
+        -----------------------------------------------------
+        Female              217             18              0
+        Male                249             32              0
+        -----------------------------------------------------
+
+                                                  The MEANS Procedure
+
+                                   Analysis Variable : CHOLESTEROL Serum cholesterol
+
+        Cholesterol status           Mean        Minimum        Maximum
+        ---------------------------------------------------------------
+        Borderline                    238            222            250
+        High                          281            252            310
+        ---------------------------------------------------------------
+

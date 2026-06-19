@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_a03_proc_summary",
+  "source_file": "assignment-03/assignment-03.sas",
+  "source_blob_sha": "8dd1a8a8207997cc562fbda8e92c2d712e895b45",
+  "source_commit": "53684d34c8dc6bf8496308ca9236800c789fa444",
+  "tier": "real_data",
+  "notes": "PROC SUMMARY problems 2-5 over SASHELP.CARS: IDGROUP/MINID, GROUPINTERNAL, PRELOADFMT+COMPLETETYPES, custom PROC FORMAT ranges. Runs as written; no external data."
+}

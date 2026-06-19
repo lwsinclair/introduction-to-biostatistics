@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_a02_proc_means",
+  "source_file": "assignment-02/program-02.sas",
+  "source_blob_sha": "9694c0c9d916e5b6e86686546d7ece1e8923ec4c",
+  "source_commit": "53684d34c8dc6bf8496308ca9236800c789fa444",
+  "tier": "real_data",
+  "notes": "PROC MEANS problems 1-3 over SASHELP.CARS and SASHELP.HEART (mean/std/n/nmiss/min/max with CLASS and WHERE). Runs as written; no external data."
+}
